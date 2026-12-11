@@ -6,6 +6,10 @@ portfólio: planos, preços, números e contatos são de demonstração, e uma f
 topo da página avisa isso ao visitante (`SiteNotice`), no mesmo formato dos outros
 sites do portfólio — sem citar a origem do layout, que fica só neste README.
 
+**No ar:** https://atlas-fitness-psi.vercel.app
+
+![Atlas Fitness](docs/captura.jpg)
+
 A composição e as animações recriam com alta fidelidade o site
 `https://considerate-years-311614.framer.app`. Mudanças em relação a ele:
 
